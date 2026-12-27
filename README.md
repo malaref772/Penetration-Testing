@@ -9,8 +9,8 @@ I am a student, not a professional. Nothing here comes from a client, a real tar
 | Folder | What it holds |
 | --- | --- |
 | `notes/` | My own summaries of concepts, in my own words |
-| `writeups/` | One write-up per PortSwigger lab I finish |
-| `scripts/` | Small helpers and checklists I actually use |
+| `portswigger/` | One file per completed PortSwigger Web Security Academy lab, named `YYYY-MM-DD-lab-slug.md` |
+| `writeups/` | My own write-ups and analyses of topics outside PortSwigger Web Security Academy labs || `scripts/` | Small helpers and checklists I actually use |
 | `templates/` | The two formats I write everything in |
 
 ## What is not in here
